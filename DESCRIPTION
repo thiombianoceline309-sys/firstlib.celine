@@ -1,16 +1,19 @@
 Package: firstlib.celine
 Type: Package
-Title: What the Package Does (Title Case)
+Title: fournir des outils d’analyses
+des données de trajets vélos sur Nantes
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Céline", "TH",
+      email = "tceline@gmail.com",
       role = c("aut", "cre")
     )
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
+Description: Il consistera principalement à “packager” les fonctions
+développées lors des exercices des sessions précédentes.
 License: What license is it under?
 Encoding: UTF-8
 LazyData: true
+
+
