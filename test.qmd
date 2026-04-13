@@ -1,0 +1,32 @@
+---
+title: "test"
+format: html
+---
+
+## Creation de test 
+
+```{r}
+usethis:: use_testthat()
+```
+
+
+```{r}
+# myfunction_R
+my_function <- function(x, y) {
+  stopifnot(is.numeric(x), is.numeric(y))
+  return(x * y)
+}
+```
+
+```{r}
+# test-myfunction.R
+test_that("my_function multiply works", {
+  expect_identical(my_function(1, 2), 1 * 2)
+  expect_error(my_function("x", 1))
+})
+```
+
+
+Package cov::package_coverage() pour la couverture du test
+Au dessus de 80%, bonne couevrture de test
+

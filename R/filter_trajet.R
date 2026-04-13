@@ -21,3 +21,4 @@ filtrer_trajet <- function(data, boucles) {
 }
 
 
+
