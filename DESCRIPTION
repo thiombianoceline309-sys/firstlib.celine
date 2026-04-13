@@ -1,7 +1,6 @@
 Package: firstlib.celine
 Type: Package
-Title: fournir des outils d’analyses
-des données de trajets vélos sur Nantes
+Title: fournir des outils d’analyses des données de trajets vélos sur Nantes
 Version: 0.1.0
 Authors@R: c(
     person(
@@ -10,10 +9,14 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: Il consistera principalement à “packager” les fonctions
-développées lors des exercices des sessions précédentes.
+Description: Il consistera principalement à “packager” les fonctions développées lors des exercices des sessions précédentes.
 License: What license is it under?
 Encoding: UTF-8
 LazyData: true
-
-
+RoxygenNote: 7.3.3
+Imports: dplyr, ggplot2, forcats
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 3.5)
